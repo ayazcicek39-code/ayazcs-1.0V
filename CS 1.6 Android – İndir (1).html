@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS 1.6 Android – İndir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     DÜZENLEME İPUCU: Renkleri buradan değiştirebilirsin.
+     ============================================================ */
+  :root {
+    --bg: #1a222c;
+    --panel: #232d3a;
+    --line: #34414f;
+    --text: #e7ebf0;
+    --muted: #9aa8b8;
+    --accent: #ffb000;
+    --accent-ink: #1a1300;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 56px 20px 72px; }
+
+  h1 {
+    font: 700 clamp(40px, 11vw, 68px)/1 "Chakra Petch", Impact, sans-serif;
+    margin: 0 0 16px;
+    letter-spacing: -0.01em;
+  }
+  h1 span { color: var(--accent); }
+  .lead { color: var(--muted); font-size: 18px; margin: 0 0 32px; max-width: 46ch; }
+
+  .download {
+    display: block;
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    font: 700 22px/1 "Chakra Petch", sans-serif;
+    padding: 20px 24px;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .download:hover { filter: brightness(1.08); }
+  .download:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
+
+  h2 { font: 700 24px/1.2 "Chakra Petch", sans-serif; margin: 56px 0 16px; }
+  ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  ol li {
+    counter-increment: s;
+    position: relative;
+    padding: 14px 16px 14px 56px;
+    background: var(--panel);
+    border-left: 3px solid var(--accent);
+    margin-bottom: 8px;
+  }
+  ol li::before {
+    content: counter(s);
+    position: absolute; left: 18px; top: 14px;
+    font: 700 18px/1.6 "Chakra Petch", sans-serif;
+    color: var(--accent);
+  }
+
+  .note {
+    margin-top: 40px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .download { transition: filter .15s; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- BAŞLIK: İstediğin gibi değiştir -->
+  <h1>CS <span>1.6</span><br>Android</h1>
+  <p class="lead">Telefonuna kurup oynayabileceğin APK. Aşağıdan indir, 3 adımda kur.</p>
+
+  <!-- İNDİRME BUTONU:
+       Aşağıdaki href="..." kısmına APK'nı yüklediğin linki yapıştır
+       (Google Drive, GitHub Releases, Mediafire vb.) -->
+  <a class="download" href="BURAYA-APK-LINKINI-YAPISTIR" rel="noopener">APK'yı indir</a>
+  <p class="meta">CS_1_6_1.apk · 4,9 MB · Android</p>
+
+  <h2>Nasıl kurulur?</h2>
+  <ol>
+    <li>Yukarıdaki butona dokunup <strong>CS_1_6_1.apk</strong> dosyasını indir.</li>
+    <li>Telefon izin isterse <strong>"Bu kaynaktan yüklemeye izin ver"</strong> seçeneğini aç (Ayarlar → Güvenlik).</li>
+    <li>İndirilen dosyaya dokun, <strong>Yükle</strong>'ye bas ve oyunu aç.</li>
+  </ol>
+
+  <p class="note">
+    Bu sayfa resmî bir Valve / Counter-Strike sayfası değildir.
+    APK'yı yalnızca güvendiğin kaynaklardan kur.
+  </p>
+
+  <footer>© 2026 · İletişim: <!-- buraya mail ya da Telegram yaz --></footer>
+</main>
+</body>
+</html>
